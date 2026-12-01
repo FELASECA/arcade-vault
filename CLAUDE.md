@@ -17,6 +17,9 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 - Alias `@/*` apunta a la raíz del repo.
 - Fuentes Geist / Geist Mono se cargan en `app/layout.tsx`; colores en `app/globals.css` con variables CSS y modo oscuro por `prefers-color-scheme`.
 
+## Skills
+-Siempre usa el /frontend-design cuando quieras hacer interfaz de usuario
+
 ## Antes de escribir código Next.js
 
 `AGENTS.md` avisa de que esta versión de Next tiene cambios que rompen con lo que se conoce de versiones anteriores. Consultar `node_modules/next/dist/docs/` antes de usar cualquier API o convención de routing.
